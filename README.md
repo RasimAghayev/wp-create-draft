@@ -1,5 +1,8 @@
 # wp-create-draft
 
+![Views](https://hits.sh/github.com/RasimAghayev/wp-create-draft.svg?label=views&color=0e75b6)
+
+
 Маленький PHP-скрипт для создания черновиков постов на WordPress через REST API.
 
 ## Требования
